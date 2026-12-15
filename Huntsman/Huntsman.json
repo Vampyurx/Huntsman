@@ -1,0 +1,16 @@
+{
+  "Name": "Huntsman",
+  "Author": "Thal Veil",
+  "Punchline": "Every monster, where it spawns, and what it drops.",
+  "Description": "A bestiary of every monster with spawn points, drops and hunting log entries. Farms drops and works through the hunting log for you, using vnavmesh to move and BossMod, Wrath Combo or Rotation Solver Reborn to fight (install those separately).",
+  "Tags": [
+    "hunting log",
+    "bestiary",
+    "monsters"
+  ],
+  "CategoryTags": [
+    "jobs",
+    "utility"
+  ],
+  "RepoUrl": "https://github.com/Vampyurx/Huntsman"
+}
